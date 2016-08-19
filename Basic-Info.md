@@ -1,0 +1,1 @@
+![basic info](https://github.com/BruceMu/TryMyWork/blob/master/mainPage.jpg)
